@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Dome - Home</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-image: url('bg image pizza dome.png');
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-attachment: fixed;
+      background-color: #fdfaf6;
+      color: #491700;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #d0f0ff;
+      padding: 20px 40px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      flex-wrap: wrap;
+    }
+    header img.logo {
+      height: 100px;
+      margin-bottom: 10px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+    nav a {
+      color: #003049;
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .hero {
+      position: relative;
+      text-align: center;
+    }
+    .hero img {
+      width: 100%;
+      max-height: 500px;
+      object-fit: cover;
+    }
+    .hero .title {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: rgba(151, 241, 196, 0.9);
+      padding: 20px 30px;
+      font-size: 2rem;
+      font-weight: bold;
+      color: #003049;
+      border-radius: 10px;
+    }
+    .section,
+    .about-section {
+      background-color: rgba(212, 239, 210, 0.95);
+      margin: 40px auto;
+      max-width: 1000px;
+      padding: 30px;
+      text-align: center;
+      border: 2px solid #a4d4f3;
+      border-radius: 12px;
+    }
+    .section img,
+    .about-section img {
+      max-width: 100%;
+      height: auto;
+      margin: 10px auto;
+      display: block;
+      border-radius: 10px;
+    }
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .features div {
+      background-color: #c8f2f5;
+      padding: 15px 20px;
+      border-radius: 10px;
+      border: 1px solid #cce7f6;
+      font-size: 1rem;
+      min-width: 150px;
+      text-align: center;
+    }
+    .menu-container {
+      background-color: #fafbfb;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 30px;
+    }
+    .header-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #000;
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+    }
+    .menu-title {
+      font-size: 2em;
+      font-weight: bold;
+      text-align: center;
+      width: 100%;
+      margin-bottom: 20px;
+    }
+    .menu-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .menu-column {
+      flex: 1 1 300px;
+    }
+    .menu-section h2 {
+      font-size: 1.4em;
+      border-bottom: 2px solid #000;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+    .menu-item {
+      margin-bottom: 15px;
+    }
+    .menu-item .name {
+      font-weight: bold;
+      display: flex;
+      justify-content: space-between;
+    }
+    .menu-item .desc {
+      font-size: 0.95em;
+      color: #333;
+    }
+    .cta {
+      background-color: #d0f0ff;
+      text-align: center;
+      padding: 40px 20px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #003049;
+    }
+    .cta button {
+      background-color: #ffffff;
+      color: #005f99;
+      padding: 12px 24px;
+      font-size: 1rem;
+      border: 2px solid #a4d4f3;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 20px;
+      transition: all 0.3s ease;
+    }
+    .cta button:hover {
+      background-color: #e0f7ff;
+      transform: scale(1.05);
+    }
+    .footer-section {
+      border-top: 2px solid #000;
+      text-align: center;
+      padding: 20px;
+      font-weight: bold;
+    }
+    @media (max-width: 768px) {
+      .hero .title {
+        font-size: 1.5rem;
+        padding: 15px 20px;
+      }
+      header {
+        flex-direction: column;
+        text-align: center;
+      }
+      .menu-row {
+        flex-direction: column;
+      }
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body>
+<header style="display: flex; justify-content: space-between; align-items: center; background-color: #d0f0ff; padding: 20px 40px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+    <img src="./images/pizza dome logo.png" alt="Pizza Dome Logo" class="logo" style="height: 130px;">  
+    <nav style="display: flex; gap: 20px; align-items: center; font-weight: 600;">
+      <a href="#" style="color: #003049;">Home</a>
+      <a href="#about" style="color: #003049;">About Us</a>
+      <a href="#menu" style="color: #003049;">Menu</a>
+      <a href="#contact" style="color: #003049;">Contact Us</a>
+      <a href="https://www.instagram.com/pizzadome.in?igsh=MTBmNXE2ZjJlODc1aA==" target="_blank" style="color: #003049;">Instagram</a>
+      <a href="tel:7304760034" style="color: #003049;">📞 7304760034</a>
+    </nav>
+  </header>  
+  <div class="hero">
+    <img src="./images/nepolitan pizza.jpg" alt="Neapolitan Pizza">
+    <div class="title">Welcome to Pizza Dome</div>
+  </div>
+  <div class="section">
+    <h2>What is Neapolitan Pizza?</h2>
+    <p>Neapolitan pizza is a traditional Italian pizza made with simple and fresh ingredients: a basic dough, raw tomatoes, fresh mozzarella cheese, fresh basil, and olive oil. No fancy toppings—just the true taste of Italy!</p>
+    <div>
+      <img src="./images/pizza dome 1.webp" alt="Neapolitan Pizza">
+      <img src="./images/pizza dome 4.webp" alt="Neapolitan Pizza">
+    </div>
+  </div>
+  <div class="section" id="about">
+    <section class="about-section">
+        <h2>About Pizza Dome</h2>
+        <img src="./images/pizza dome logo.png" alt="Pizza Dome Logo">
+        <p>Welcome to Pizza Dome, where every slice tells a story of passion, flavor, and tradition. We believe in crafting pizzas that not only taste delicious but also bring people together. From our signature Margherita to our spicy Diavola, each pizza is a masterpiece made with love and the freshest ingredients.</p>
+        <p>At Pizza Dome, we are not just about serving food; we are about creating memorable experiences, one slice at a time. Come join us on this journey of flavors and discover the art of authentic Italian pizza.</p>
+    </section>
+    <section class="chef-section">
+        <h2>Meet Our Chef</h2>
+        <div class="chef-video">
+            <video autoplay loop muted playsinline>
+                <source src="./images/pizza dome 2.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <p>Our head chef is a master of the art of pizza making.And in crafting the perfect crust and blending fresh ingredients, he ensures every pizza at Pizza Dome is a slice of perfection.</p>
+    </section>
+    <h2>Our Highlights</h2>
+    <div class="features">
+        <div><strong>100% Pure Veg</strong></div>
+        <div><strong>50+ Happy Customers Every Day</strong></div>
+        <div><strong>Authentic Italian Recipes</strong></div>
+    </div>
+</div>    
+<div class="menu-container">
+  <div class="menu-title">Menu</div>
+  <div class="menu-container">
+    <div class="header-section">
+      <div class="left-info">
+        <h3>WE ARE Open</h3>
+        <p>7:00 pm - 11:30 pm</p>
+      </div>
+      <div class="menu-title">PIZZA DOME</div>
+      <div class="right-info">
+        <h3>MAKE A Reservation</h3>
+        <p>+91 7977347872<br>+91 8652395305<br>+91 8879362543</p>
+      </div>
+    </div>
+    <div class="menu-row">
+      <div class="menu-column">
+        <div class="menu-section">
+          <h2>Pizza</h2>
+          <div class="menu-item">
+            <div class="name">Classic Margherita <span>185</span></div>
+            <div class="desc">A toasted English muffin topped with Canadian bacon, a poached egg, and hollandaise sauce.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Fiamma 🌶 <span>215</span></div>
+            <div class="desc">Toasted bread topped with mashed avocado, salt and pepper, and a sprinkle of red pepper flakes for a little heat.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Supremo <span>245</span></div>
+            <div class="desc">A fluffy egg dish filled with cheese and your choice of vegetables and/or meat.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Nuttela <span>235</span></div>
+            <div class="desc">Crispy and golden waffles topped with butter and syrup make for a delicious and satisfying breakfast.</div>
+          </div>
+        </div>
+        <div class="menu-section">
+          <h2>Starter</h2>
+          <div class="menu-item">
+            <div class="name">Dough Balls <span>225</span></div>
+            <div class="desc">Toasted bread topped with a mix of fresh tomatoes, garlic, basil, and olive oil.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Fire Dough Balls <span>245</span></div>
+            <div class="desc">Creamy dip made with spinach, artichoke hearts, Parmesan cheese, and garlic, served with tortilla chips or pita.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Cheese Garlic Pull Apart <span>215</span></div>
+            <div class="desc">A fluffy egg dish filled with cheese and your choice of vegetables and/or meat.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Veggie Garlic Pull Apart <span>235</span></div>
+            <div class="desc">Shrimp sautéed with garlic, lemon juice, and butter, served with crusty bread for dipping.</div>
+          </div>
+        </div>
+        <div class="menu-section">
+          <h2>Add Ons</h2>
+          <div class="menu-item"><div class="name">Extra Toppings <span>30</span></div></div>
+          <div class="menu-item"><div class="name">Extra Cheese <span>45</span></div></div>
+          <div class="menu-item"><div class="name">Paneer Add On <span>55</span></div></div>
+          <div class="menu-item"><div class="name">Burrata Add On <span>95</span></div></div>
+          <div class="menu-item"><div class="name">Buffalo Add On <span>95</span></div></div>
+        </div>
+      </div>
+      <div class="menu-column">
+        <div class="menu-section">
+          <h2>Signature Pizza</h2>
+          <div class="menu-item">
+            <div class="name">Farm Fresca <span>265</span></div>
+            <div class="desc">Tender chicken breasts sautéed in a flavorful sauce of white wine, capers, and lemon juice. Served with a side of garlic mashed potatoes and steamed asparagus.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Diavola 🌶 <span>285</span></div>
+            <div class="desc">A hearty vegetarian dish made with a variety of fresh vegetables cooked in a spicy, aromatic curry sauce. Served over a bed of fluffy basmati rice.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Verdure <span>315</span></div>
+            <div class="desc">Fresh salmon fillets grilled to perfection and served with a tangy lemon butter sauce. Served with a side of roasted vegetables and rice pilaf.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Burrata <span>355</span></div>
+            <div class="desc">Succulent beef tenderloin seasoned with a blend of spices and served with a sweet and tangy apple chutney. Served with a side of roasted sweet potatoes and green beans.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Buffalo Margherita <span>375</span></div>
+            <div class="desc">Tender strips of beef cooked in a savory mushroom sauce and served over a bed of egg noodles. Garnished with a dollop of sour cream and fresh parsley.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Paneer Pepprika <span>395</span></div>
+            <div class="desc">Creamy risotto cooked with fresh mushrooms, Parmesan cheese, and aromatic herbs, topped with a sprinkle of parsley.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Paneer Pesto <span>395</span></div>
+            <div class="desc">Breaded chicken breast topped with marinara sauce and melted mozzarella cheese, served with a side of spaghetti.</div>
+          </div>
+          <div class="menu-item">
+            <div class="name">Make Your Own Pizza <span>495</span></div>
+          </div>
+        </div>
+        <div class="menu-section">
+          <h2>Drinks</h2>
+          <div class="menu-item"><div class="name">Water <span>10</span></div></div>
+          <div class="menu-item"><div class="name">Coke <span>20</span></div></div>
+          <div class="menu-item"><div class="name">Thumbs Up <span>20</span></div></div>
+          <div class="menu-item"><div class="name">Sprite <span>20</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      Thakur Village, Near Vodafone gallery opp to Vasant sagar bldg, Kandivali-400101
+    </div>
+  </div>  
+  <div class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p><strong>Address:</strong> Mahavir Nagar, Kandivali West, Mumbai</p>
+    <p><strong>Phone:</strong> +91-79773-47872</p>
+    <p><strong>Email:</strong> <a href="mailto:pizzadome04@gmail.com">pizzadome04@gmail.com</a></p>
+      <h2>Follow Us</h2>
+    <p><a href="https://www.instagram.com/pizzadome.in?igsh=MTBmNXE2ZjJlODc1aA==" target="_blank">pizzadome.in on instagram </a></p>
+  </div>
+  <div class="cta">
+    <h2>Visit Now and Experience Italy in Every Bite!</h2> 
+    <footer><h5>© 2025 Pizza Dome. All rights reserved.</h5></footer>   
+  </div>
+  <script>
+    document.querySelectorAll('.jump-link').forEach(link => {
+        link.addEventListener('click', () => {
+            link.classList.add('jumping');
+            setTimeout(() => link.classList.remove('jumping'), 600);
+        });
+    });
+</script> 
+</body>
+</html>
